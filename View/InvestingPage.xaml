@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gymnasiearbete_bank.InvestingPage"
+             Title="InvestingPage"
+             xmlns:ViewModel="clr-namespace:Gymnasiearbete_bank.ViewModel"
+             xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.Maui;assembly=LiveChartsCore.SkiaSharpView.Maui">
+
+
+    <ContentPage.BindingContext>
+        <ViewModel:CryptoViewModel />
+    </ContentPage.BindingContext>
+
+    
+        <Grid  RowDefinitions="Auto,*,*,*,*,*,Auto" ColumnDefinitions="*,*,*" RowSpacing="20">
+
+            <Picker Grid.Row="0" ItemsSource="{Binding CoinOptions}" SelectedItem="{Binding SelectedCoin}" Title="Välj vilken crypto coin" WidthRequest="150" Grid.Column="0" />
+
+            <Picker Grid.Row="0" ItemsSource="{Binding DaysOptions}" SelectedItem="{Binding SelectedDays}" Title="Välj antal dagar" WidthRequest="150" Grid.Column="1" />
+
+
+            <lvc:CartesianChart Grid.Row="1" Grid.RowSpan="4" Grid.ColumnSpan="3"  Series="{Binding Series}" XAxes="{Binding XAxes}" YAxes="{Binding YAxes}"/>
+
+            <Border Grid.Row="5" Grid.Column="0" BackgroundColor="White" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12" >
+             
+                <HorizontalStackLayout>
+                    <Label Text="{Binding InvestName}" TextColor="Black" />
+                    <Label Text="{Binding CurrentPrice, StringFormat=' {0:N0} kr'}" TextColor="Black" />
+                </HorizontalStackLayout>
+                
+            </Border>
+
+            <Border Grid.Row="5" Grid.Column="1" BackgroundColor="green" Stroke="MediumPurple" StrokeThickness="2" StrokeShape="RoundRectangle 12" >
+            <VerticalStackLayout>
+                <Button Text="Investera" BackgroundColor= "green" TextColor="MediumPurple" Command="{Binding InvestingButtonCommand}" BorderColor="Purple" BorderWidth="2"/>
+
+                <HorizontalStackLayout  Spacing="50" >
+                    <Picker ItemsSource="{Binding AccountsList}" SelectedItem="{Binding SelectedAccount}" Title="Välj vilket konto och hur mycket" WidthRequest="200" TextColor="White"/>
+                    <Entry Text="{Binding InvestingAmount}" BackgroundColor="White" TextColor="Black" WidthRequest="120"/>
+
+                </HorizontalStackLayout>
+
+            </VerticalStackLayout>
+        </Border>
+            
+            <Border Grid.Row="5" Grid.Column="2" BackgroundColor="red" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12" >
+            <Button  Text="Se dinna investeringar" WidthRequest="200" Command="{Binding LookAtInvestmentsButtonCommand}" BackgroundColor="Green"/>
+
+        </Border>
+
+            <Grid Grid.Row="6" Grid.ColumnSpan="3" BackgroundColor="MediumPurple" ColumnDefinitions="*,*,*,*" Padding="10" ColumnSpacing="10">
+
+                <Button Grid.Column="0" Text="Översikt " BackgroundColor="White" TextColor="MediumPurple" Clicked="OversiktButtonClicked" />
+                <Button Grid.Column="1" Text="Sparande" BackgroundColor="White" TextColor="MediumPurple" Clicked="SavingsButtonClicked"/>
+                <Button Grid.Column="2" Text="Investeringar" BackgroundColor="White" TextColor="MediumPurple" />
+                <Button Grid.Column="3" Text="Profil" BackgroundColor="White" TextColor="MediumPurple" Clicked="ProfileButtonClicked" />
+
+            </Grid>
+        </Grid>
+    
+</ContentPage>

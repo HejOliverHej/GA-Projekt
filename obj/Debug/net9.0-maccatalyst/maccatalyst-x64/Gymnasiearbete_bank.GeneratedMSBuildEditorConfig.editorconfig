@@ -1,0 +1,109 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Gymnasiearbete_bank
+build_property.ProjectDir = C:\Users\oliver.bafverholm\source\repos\Gymnasiearbete_bank\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/AccountDetailsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.AccountDetailsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\AccountDetailsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\AccountDetailsPage.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/AdminHomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.AdminHomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\AdminHomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\AdminHomePage.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/CustomerHomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.CustomerHomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\CustomerHomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\CustomerHomePage.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/InvestingPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.InvestingPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\InvestingPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\InvestingPage.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/Logginside.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.Logginside.xaml
+build_metadata.AdditionalFiles.TargetPath = View\Logginside.xaml
+build_metadata.AdditionalFiles.RelativePath = View\Logginside.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/LookAtInvestments.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.LookAtInvestments.xaml
+build_metadata.AdditionalFiles.TargetPath = View\LookAtInvestments.xaml
+build_metadata.AdditionalFiles.RelativePath = View\LookAtInvestments.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/ProfilePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.ProfilePage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\ProfilePage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\ProfilePage.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/SavingsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.SavingsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\SavingsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\SavingsPage.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/SignInPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.SignInPage.xaml
+build_metadata.AdditionalFiles.TargetPath = View\SignInPage.xaml
+build_metadata.AdditionalFiles.RelativePath = View\SignInPage.xaml
+
+[C:/Users/oliver.bafverholm/source/repos/Gymnasiearbete_bank/View/Startside.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Gymnasiearbete_bank.View.Startside.xaml
+build_metadata.AdditionalFiles.TargetPath = View\Startside.xaml
+build_metadata.AdditionalFiles.RelativePath = View\Startside.xaml

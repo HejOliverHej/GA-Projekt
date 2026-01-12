@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gymnasiearbete_bank.AdminHomePage"
+             Title="AdminHomePage"
+              x:Name="PageRoot"
+                          xmlns:ViewModel="clr-namespace:Gymnasiearbete_bank.ViewModel">
+
+    <ContentPage.BindingContext>
+        <ViewModel:AdminInfoViewModel />
+    </ContentPage.BindingContext>
+    <ScrollView>
+        
+    
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Label Text="Alla användare" FontSize="28" HorizontalOptions="Center" />
+        <CollectionView ItemsSource="{Binding Users}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border BackgroundColor="Black" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Username}" FontAttributes="Bold" FontSize="20" />
+                            <Label Text="{Binding AccountCount, StringFormat='Antal konton: {0}'}" />
+                            <Label Text="{Binding TotalBalance, StringFormat='Totalt saldo: {0:N0} kr'}" />
+                            <Button Text="Visa konton" Command="{Binding BindingContext.ShowUserAccountsCommand, Source={x:Reference PageRoot}}" CommandParameter="{Binding Username}" />
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

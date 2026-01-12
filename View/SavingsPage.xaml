@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gymnasiearbete_bank.SavingsPage"
+             Title="SavingsPage">
+    <Grid  RowDefinitions="Auto,*,*,*,*,*,Auto" ColumnDefinitions="*,*,*" RowSpacing="20">
+
+        <Grid Grid.Row="0" Grid.ColumnSpan="3" BackgroundColor="MediumPurple" ColumnDefinitions="*,*,*,*" Padding="10" ColumnSpacing="10">
+
+            <Button Grid.Column="0" Text="Sparande" BackgroundColor="White" TextColor="MediumPurple" FontAttributes="Bold"  />
+            <Button Grid.Column="1" Text="Sparande" BackgroundColor="White" TextColor="MediumPurple" />
+            <Button Grid.Column="2" Text="Sparande" BackgroundColor="White" TextColor="MediumPurple" />
+            <Button Grid.Column="3" Text="Sparande" BackgroundColor="White" TextColor="MediumPurple" />
+
+        </Grid>
+
+        <Border Grid.Row="1" Grid.Column="1" BackgroundColor="White" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12" >
+            <Label Text="Belopp" TextColor="Black" />
+        </Border>
+
+        <Border Grid.Row="2" Grid.Column="1" BackgroundColor="White" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12" >
+            <Label Text="Belopp" TextColor="Black" />
+        </Border>
+
+        <Border Grid.Row="3" Grid.Column="1" BackgroundColor="White" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12" >
+            <Label Text="Belopp" TextColor="Black" />
+        </Border>
+
+        <Border Grid.Row="4" Grid.Column="1" BackgroundColor="White" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12" >
+            <Label Text="Belopp" TextColor="Black" />
+        </Border>
+
+        <Border Grid.Row="5" Grid.Column="1" BackgroundColor="White" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12" >
+            <Label Text="Belopp" TextColor="Black" />
+        </Border>
+
+        <Grid Grid.Row="6" Grid.ColumnSpan="3" BackgroundColor="MediumPurple" ColumnDefinitions="*,*,*,*" Padding="10" ColumnSpacing="10">
+
+            <Button Grid.Column="0" Text="Översikt " BackgroundColor="White" TextColor="MediumPurple" Clicked="OversiktButtonClicked"  />
+            <Button Grid.Column="1" Text="Sparande" BackgroundColor="White" TextColor="MediumPurple" />
+            <Button Grid.Column="2" Text="Investeringar" BackgroundColor="White" TextColor="MediumPurple" Clicked="InvestingButtonClicked" />
+            <Button Grid.Column="3" Text="Profil" BackgroundColor="White" TextColor="MediumPurple" Clicked="ProfileButtonClicked" />
+
+        </Grid>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Gymnasiearbete_bank.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Gymnasiearbete_bank"
+    FlyoutBehavior="Disabled"
+    Title="Gymnasiearbete_bank">
+
+    <ShellContent
+        Title="Startside"
+        ContentTemplate="{DataTemplate local:Startside}"
+        Route="Startside" />
+    <ShellContent
+        Title="kundsida"
+        ContentTemplate="{DataTemplate local:Logginside}"
+        Route="Logginside" />
+    <ShellContent
+        Title="Home kund"
+        ContentTemplate="{DataTemplate local:CustomerHomePage}"
+        Route="CustomerHomePage" />
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:AdminHomePage}"
+        Route="AdminHomePage" />
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+    <ShellContent
+         Title="Home"
+         ContentTemplate="{DataTemplate local:SavingsPage}"
+         Route="SavingsPage" />
+    <ShellContent
+         Title="Home"
+         ContentTemplate="{DataTemplate local:InvestingPage}"
+         Route="InvestingPage" />
+    <ShellContent
+         Title="Home"
+         ContentTemplate="{DataTemplate local:ProfilePage}"
+         Route="ProfilePage" />
+    <ShellContent
+         Title="Home"
+         ContentTemplate="{DataTemplate local:SignInPage}"
+         Route="SignInPage" />
+    <ShellContent
+     Title="Home"
+     ContentTemplate="{DataTemplate local:LookAtInvestments}"
+     Route="LookAtInvestments" />
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:AccountDetailsPage}" 
+        Route="AccountDetailsPage"/>
+
+
+
+</Shell>

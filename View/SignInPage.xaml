@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gymnasiearbete_bank.SignInPage"
+             Title="SignInPage">
+
+
+    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10"  WidthRequest="250">
+
+        <Label Text="Skapa konto" WidthRequest="250" FontSize="20"/>
+        <Entry x:Name="UsernameEntry" Placeholder="Username" WidthRequest="250"/>
+        <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True" WidthRequest="250"/>
+        <Button Text="Sign in" Clicked="SignInbtn_Clicked" WidthRequest="250"/>
+        <Label Text="Empty" x:Name="StatusLabel"/>
+        <Button Clicked="Onbackbuttonclicked" Text="Tillbaka"/>
+
+    </VerticalStackLayout>
+</ContentPage>

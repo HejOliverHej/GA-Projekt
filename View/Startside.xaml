@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gymnasiearbete_bank.Startside"
+             Title="NordTrust">
+
+    <VerticalStackLayout Spacing="100">
+        
+        <Label Text="Välkommen till NordTrust" VerticalOptions="Center" HorizontalOptions="Center" FontSize="50" />
+
+        <Label Text="Börja med att välja " VerticalOptions="Center" HorizontalOptions="Center" FontSize="20"/>
+
+
+        <HorizontalStackLayout HorizontalOptions="Center" Spacing="50" >
+
+            <Button Text="Privat" Clicked="OnButtonClicked" WidthRequest="100" HeightRequest="100" />
+
+            <Button Text="Företag" Clicked="OnButtonClicked" WidthRequest="100" HeightRequest="100"/>
+
+            <Button Text="Admin" Clicked="OnButtonClicked" WidthRequest="100" HeightRequest="100"/>
+
+        </HorizontalStackLayout >
+        
+    </VerticalStackLayout>
+</ContentPage>

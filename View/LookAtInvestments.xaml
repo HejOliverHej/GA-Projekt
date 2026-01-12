@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gymnasiearbete_bank.LookAtInvestments"
+             Title="LookAtInvestments"
+             xmlns:ViewModel="clr-namespace:Gymnasiearbete_bank.ViewModel"
+             x:Name="PageRoot">
+
+
+    <ContentPage.BindingContext>
+        <ViewModel:InvestmentViewModel />
+    </ContentPage.BindingContext>
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Button Text="Tillbaka till Crypto" Command="{Binding BackToCryptoCommand}" />
+        <Label Text="Dina investeringar" FontSize="24" HorizontalOptions="Center" />
+        <CollectionView ItemsSource="{Binding Investments}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border BackgroundColor="Black" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12" >
+                        <Grid ColumnDefinitions="*, Auto">
+                            <VerticalStackLayout Grid.Column="0">
+                                <Label Text="{Binding Coin}" FontAttributes="Bold" />
+                                <Label Text="{Binding AmountInvested, StringFormat='Belopp: {0:N0} kr'}" />
+                                <Label Text="{Binding PriceAtPurchase, StringFormat='Pris vid köp: {0:N0} kr'}" />
+                                <Label Text="{Binding Date, StringFormat='Datum: {0:yyyy-MM-dd HH:mm}'}" />
+                                <Label Text="{Binding AccountName, StringFormat='Konto: {0}'}" />
+                            </VerticalStackLayout>
+                            <HorizontalStackLayout  Grid.Column="1" Spacing="20">
+                                <VerticalStackLayout Spacing="10">
+                                    <Label Text="{Binding ProfitPercent, StringFormat='Förändring: {0:F2}%'}" />
+                                    <Label Text="{Binding SellPriceNow, StringFormat ='Pris nu: {0:N0} kr'}" />
+                                </VerticalStackLayout>
+                                <Button Text="Sälj" Command="{Binding BindingContext.SellCommand, Source={x:Reference PageRoot}}" CommandParameter="{Binding}"/>
+                            </HorizontalStackLayout>
+                        
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

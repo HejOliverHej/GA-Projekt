@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:ViewModel="clr-namespace:Gymnasiearbete_bank.ViewModel"
+             x:Class="Gymnasiearbete_bank.CustomerHomePage"
+             x:Name="Page"
+             Title="CustomerHomePage">
+
+
+
+
+
+    <ContentPage.BindingContext>
+        <ViewModel:AccountsViewModel />
+    </ContentPage.BindingContext>
+    
+    <Grid  RowDefinitions="Auto,*,*,*,*,*,Auto" ColumnDefinitions="*,*,*" RowSpacing="20">
+
+        
+        <ScrollView Grid.Row="1" Grid.Column="1" Grid.RowSpan="4">
+            <CollectionView ItemsSource="{Binding Accounts}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border BackgroundColor="White"
+                            Stroke="MediumPurple"
+                            StrokeThickness="2"
+                            Padding="20"
+                            StrokeShape="RoundRectangle 12">
+                            <VerticalStackLayout>
+                                <Label Text="{Binding AccountName, StringFormat='KontoNamn: {0}'}"
+                                   FontSize="16"
+                                   TextColor="Black" />
+                                <Label Text="{Binding Balance, StringFormat='{0} Kr'}"
+                                   FontSize="16"
+                                   TextColor="DarkGreen" />
+                                <Button Text="Redigera konto"
+                                    Command="{Binding BindingContext.EditCommand, Source={x:Reference Page}}"
+                                    CommandParameter="{Binding .}" />
+
+                            </VerticalStackLayout>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </ScrollView>
+
+        <Border x:Name="Border1" Grid.Row="5" Grid.Column="1" BackgroundColor="White" Stroke="MediumPurple" StrokeThickness="2" Padding="20" StrokeShape="RoundRectangle 12">
+            <Button Text="Skapa nytt konto"  Command="{Binding MakeAccountCommand}"/>
+        </Border>
+
+        <Grid Grid.Row="6" Grid.ColumnSpan="3" BackgroundColor="MediumPurple" ColumnDefinitions="*,*,*,*" Padding="10" ColumnSpacing="10">
+
+            <Button Grid.Column="0" Text="Översikt " BackgroundColor="White" TextColor="MediumPurple"  />
+            <Button Grid.Column="1" Text="Sparande" BackgroundColor="White" TextColor="MediumPurple" Clicked="SavingsButtonClicked"/>
+            <Button Grid.Column="2" Text="Investeringar" BackgroundColor="White" TextColor="MediumPurple" Clicked="InvestingButtonClicked" />
+            <Button Grid.Column="3" Text="Profil" BackgroundColor="White" TextColor="MediumPurple" Clicked="ProfileButtonClicked" />
+
+        </Grid>
+    </Grid>
+
+</ContentPage>
